@@ -1,0 +1,7 @@
+Mon Nov 30 17:23:52 KST 2026
+agent-admin
+x86_64
+16
+               total        used        free      shared  buff/cache   available
+Mem:           15563         740       14543          26         495       14823
+Swap:           4096           0        4096

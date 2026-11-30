@@ -1,0 +1,1 @@
+Mon Nov 30 18:54:11 KST 2026 - Manually terminated after observing repeated CPU cooldown and memory recovery cycles.

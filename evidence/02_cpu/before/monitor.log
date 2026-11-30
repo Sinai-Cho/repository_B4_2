@@ -1,0 +1,817 @@
+Monitoring started: agent-leak-app
+Waiting for application (up to 60s)...
+------------------------------------------------------------
+2026-11-30 17:54:23.574 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+   31.8  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+  30.7  0.1 18028  23076    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+   31.8 do_wait                  agent-leak-app
+   4601    4601 SN+  30.7 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:24.094 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    9.4  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   6.1  0.1 18028  23076    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    9.4 do_wait                  agent-leak-app
+   4601    4601 SN+   6.1 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:24.615 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    5.5  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   3.4  0.1 18028  23076    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    5.5 do_wait                  agent-leak-app
+   4601    4601 SN+   3.4 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:25.137 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    3.9  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   2.3  0.1 18028  23076    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    3.9 do_wait                  agent-leak-app
+   4601    4601 SN+   2.3 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:25.656 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    3.0  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   1.8  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    3.0 do_wait                  agent-leak-app
+   4601    4601 SN+   1.8 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:26.174 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    2.4  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   1.4  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    2.4 do_wait                  agent-leak-app
+   4601    4601 SN+   1.4 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:26.694 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    2.0  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   1.2  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    2.0 do_wait                  agent-leak-app
+   4601    4601 SN+   1.2 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:27.214 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    1.8  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   1.0  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    1.8 do_wait                  agent-leak-app
+   4601    4601 SN+   1.0 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:27.731 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    1.6  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.9  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    1.5 do_wait                  agent-leak-app
+   4601    4601 SN+   0.9 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:28.252 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    1.4  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.8  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    1.4 do_wait                  agent-leak-app
+   4601    4601 SN+   0.8 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:28.771 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    1.2  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.9  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    1.2 do_wait                  agent-leak-app
+   4601    4601 SN+   0.9 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:29.292 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    1.1  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.8  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    1.1 do_wait                  agent-leak-app
+   4601    4601 SN+   0.8 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:29.810 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    1.0  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.7  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    1.0 do_wait                  agent-leak-app
+   4601    4601 SN+   0.7 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:30.330 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    1.0  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.7  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    1.0 do_wait                  agent-leak-app
+   4601    4601 SN+   0.7 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:30.849 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.9  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.6  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.9 do_wait                  agent-leak-app
+   4601    4601 SN+   0.6 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:31.369 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.8  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.6  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.8 do_wait                  agent-leak-app
+   4601    4601 SN+   0.6 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:31.889 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.8  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.8  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.8 do_wait                  agent-leak-app
+   4601    4601 SN+   0.8 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:32.408 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.7  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.7  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.7 do_wait                  agent-leak-app
+   4601    4601 SN+   0.7 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:32.929 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.7  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.7  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.7 do_wait                  agent-leak-app
+   4601    4601 SN+   0.7 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:33.447 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.6  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.7  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.6 do_wait                  agent-leak-app
+   4601    4601 SN+   0.7 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:33.967 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.6  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.6  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.6 do_wait                  agent-leak-app
+   4601    4601 SN+   0.6 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:34.486 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.6  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.6  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.6 do_wait                  agent-leak-app
+   4601    4601 SN+   0.6 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:35.007 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.6  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.7  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.6 do_wait                  agent-leak-app
+   4601    4601 SN+   0.7 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:35.526 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.5  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.7  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.5 do_wait                  agent-leak-app
+   4601    4601 SN+   0.7 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:36.047 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.5  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.7  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.5 do_wait                  agent-leak-app
+   4601    4601 SN+   0.7 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:36.566 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.5  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.6  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.5 do_wait                  agent-leak-app
+   4601    4601 SN+   0.6 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:37.087 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.5  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.6  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.5 do_wait                  agent-leak-app
+   4601    4601 SN+   0.6 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:37.607 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.4  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.6  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.4 do_wait                  agent-leak-app
+   4601    4601 SN+   0.6 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:38.128 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.4  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.8  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.4 do_wait                  agent-leak-app
+   4601    4601 SN+   0.8 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:38.650 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.4  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.7  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.4 do_wait                  agent-leak-app
+   4601    4601 SN+   0.7 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:39.170 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.4  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.7  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.4 do_wait                  agent-leak-app
+   4601    4601 SN+   0.7 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:39.690 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.4  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.7  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.4 do_wait                  agent-leak-app
+   4601    4601 SN+   0.7 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:40.211 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.4  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.7  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.4 do_wait                  agent-leak-app
+   4601    4601 SN+   0.7 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:40.730 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.4  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.6  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.4 do_wait                  agent-leak-app
+   4601    4601 SN+   0.6 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:41.251 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.3  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.8  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.3 do_wait                  agent-leak-app
+   4601    4601 SN+   0.8 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:41.769 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.3  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.8  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.3 do_wait                  agent-leak-app
+   4601    4601 SN+   0.8 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:42.291 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.3  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.7  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.3 do_wait                  agent-leak-app
+   4601    4601 SN+   0.7 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:42.811 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.3  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.7  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.3 do_wait                  agent-leak-app
+   4601    4601 SN+   0.7 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:43.331 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.3  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.7  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.3 do_wait                  agent-leak-app
+   4601    4601 SN+   0.7 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:43.851 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.3  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.7  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.3 do_wait                  agent-leak-app
+   4601    4601 SN+   0.7 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:44.370 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.3  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.9  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.3 do_wait                  agent-leak-app
+   4601    4601 SN+   0.9 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:44.891 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.3  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.8  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.3 do_wait                  agent-leak-app
+   4601    4601 SN+   0.8 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:45.410 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.3  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.8  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.3 do_wait                  agent-leak-app
+   4601    4601 SN+   0.8 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:45.931 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.3  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.8  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.3 do_wait                  agent-leak-app
+   4601    4601 SN+   0.8 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:46.450 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.3  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.8  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.3 do_wait                  agent-leak-app
+   4601    4601 SN+   0.8 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:46.972 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.2  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.8  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.2 do_wait                  agent-leak-app
+   4601    4601 SN+   0.8 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:47.490 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.2  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.9  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.2 do_wait                  agent-leak-app
+   4601    4601 SN+   0.9 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:48.010 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.2  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.9  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.2 do_wait                  agent-leak-app
+   4601    4601 SN+   0.9 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:48.530 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.2  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.9  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.2 do_wait                  agent-leak-app
+   4601    4601 SN+   0.9 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:49.050 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.2  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.8  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.2 do_wait                  agent-leak-app
+   4601    4601 SN+   0.8 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:49.568 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.2  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.8  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.2 do_wait                  agent-leak-app
+   4601    4601 SN+   0.8 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:50.088 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.2  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.8  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.2 do_wait                  agent-leak-app
+   4601    4601 SN+   0.8 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:50.607 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.2  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   1.0  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.2 do_wait                  agent-leak-app
+   4601    4601 SN+   1.0 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:51.129 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.2  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   1.0  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.2 do_wait                  agent-leak-app
+   4601    4601 SN+   1.0 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:51.650 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.2  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.9  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.2 do_wait                  agent-leak-app
+   4601    4601 SN+   0.9 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:52.168 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.2  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.9  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.2 do_wait                  agent-leak-app
+   4601    4601 SN+   0.9 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:52.689 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.2  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.9  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.2 do_wait                  agent-leak-app
+   4601    4601 SN+   0.9 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+------------------------------------------------------------
+2026-11-30 17:54:53.210 KST
+Tracked PIDs: 4599,4601
+[Process status]
+    PID    PPID USER     STAT %CPU %MEM   RSS    VSZ NLWP COMMAND
+   4599    4519 agent-a+ S+    0.2  0.0  2136   2908    1 agent-leak-app
+   4601    4599 agent-a+ SN+   0.9  0.1 18092  24100    1 agent-leak-app
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+   4599    4599 S+    0.2 do_wait                  agent-leak-app
+   4601    4601 SN+   0.9 poll_schedule_timeout.co agent-leak-app
+[Port status]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      1            0.0.0.0:15034      0.0.0.0:*    users:(("agent-leak-app",pid=4601,fd=4))
+All tracked processes have terminated (or disappeared).
+2026-11-30 17:54:56 KST
+Monitoring finished.

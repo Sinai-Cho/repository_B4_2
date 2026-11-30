@@ -1,0 +1,2700 @@
+2026-11-30 18:51:18.785 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+   17.8 do_wait                  agent-leak-app
+  29276   29276 SN+  14.2 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:19.307 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    6.2 do_wait                  agent-leak-app
+  29276   29276 SN+   4.1 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:19.825 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    3.7 do_wait                  agent-leak-app
+  29276   29276 SN+   2.4 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:20.345 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    2.7 do_wait                  agent-leak-app
+  29276   29276 SN+   1.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:20.862 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    2.1 do_wait                  agent-leak-app
+  29276   29276 SN+   1.7 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:21.381 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    1.7 do_wait                  agent-leak-app
+  29276   29276 SN+   1.4 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:21.901 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    1.4 do_wait                  agent-leak-app
+  29276   29276 SNl+  1.2 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.9 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.0 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:22.422 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    1.2 do_wait                  agent-leak-app
+  29276   29276 SNl+  1.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.9 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.0 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:22.942 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    1.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.9 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.0 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:23.462 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    1.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.8 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.0 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:23.984 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.9 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.7 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.0 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:24.503 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.8 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.6 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.9 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.0 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:25.022 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.7 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.6 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.8 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.2 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:25.543 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.7 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.5 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.2 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:26.059 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.6 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.5 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.2 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:26.582 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.6 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.4 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.1 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:27.103 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.5 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.4 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.1 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:27.625 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.5 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.4 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.9 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.1 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:28.144 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.5 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.4 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.8 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.4 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:28.665 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.4 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.3 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.8 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.4 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:29.185 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.4 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.3 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.3 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:29.702 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.4 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.3 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.3 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:30.223 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.4 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.3 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.3 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:30.744 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.4 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.3 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.8 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.3 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:31.264 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.3 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.3 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.8 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:31.784 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.3 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.3 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:32.305 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.3 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.2 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:32.826 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.3 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.2 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:33.346 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.3 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.2 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:33.868 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.3 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.2 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.8 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.4 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:34.387 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.3 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.2 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:34.906 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.3 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.2 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:35.426 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.2 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.2 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:35.946 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.2 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.2 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:36.466 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.2 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.2 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:36.988 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.2 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.2 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:37.509 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.2 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.2 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:38.027 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.2 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.2 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:38.548 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.2 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.2 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:39.067 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.2 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:39.588 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.2 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:40.108 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.2 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:40.629 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.2 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:41.147 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.2 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:41.667 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.2 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:42.187 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.2 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:42.703 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.2 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:43.224 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.2 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 RNl+  0.5 -                        agent-leak-app
+
+2026-11-30 18:51:43.746 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:44.268 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:44.788 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:45.306 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:45.823 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:46.345 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 RNl+  0.5 -                        agent-leak-app
+
+2026-11-30 18:51:46.865 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:47.385 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:47.905 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:48.425 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:48.948 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:49.468 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:49.988 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:50.508 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:51.030 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:51.549 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:52.068 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:52.585 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:53.106 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:53.633 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.4 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:54.186 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.7 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.4 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:54.753 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.4 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:55.326 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.4 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:55.901 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:56.459 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:57.011 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:57.573 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.4 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:58.128 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.1 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.4 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:58.694 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.9 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.4 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:59.273 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.9 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:51:59.841 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.9 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:00.415 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:00.989 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:01.569 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.9 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:02.130 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.9 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:02.703 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.9 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:03.261 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:03.819 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:04.399 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:04.958 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:05.535 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  0.9 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:06.101 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:06.645 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:07.230 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:07.813 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:08.377 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.1 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:08.939 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:09.504 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:10.073 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:10.636 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:11.201 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:11.778 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:12.335 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:12.866 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:13.407 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:13.993 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:14.568 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:15.133 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:15.700 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.1 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:16.284 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:16.891 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:17.453 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:18.018 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.0 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:18.589 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.1 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:19.145 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.1 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:19.740 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.1 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:20.312 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.1 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:20.881 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.1 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:21.461 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:22.020 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:22.599 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.1 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:23.158 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.1 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:23.720 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.1 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:24.301 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.1 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:24.886 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:25.471 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:26.069 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:26.625 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:27.204 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:27.775 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:28.351 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:28.951 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:29.516 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:30.089 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.1 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:30.682 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:31.246 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:31.809 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:32.395 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:32.990 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:33.549 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:34.134 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:34.688 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:35.245 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:35.792 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:36.362 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:36.924 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:37.486 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:38.037 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:38.596 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:39.157 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:39.703 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:40.280 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:40.839 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:41.385 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:41.949 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:42.514 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:43.057 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:43.610 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:44.159 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:44.704 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:45.259 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.5 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:45.796 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:46.338 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:46.880 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:47.429 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.2 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:48.000 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 RNl+  1.3 -                        agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:48.576 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:49.125 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:49.689 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:50.261 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:50.836 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:51.405 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:51.967 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:52.537 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:53.102 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:53.668 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:54.240 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:54.796 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:55.367 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:55.946 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:56.505 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:57.061 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:57.629 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:58.197 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:58.769 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:59.331 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:52:59.892 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:00.456 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:01.020 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:01.591 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:02.163 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:02.725 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:03.261 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:03.806 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:04.362 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:04.893 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:05.441 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:06.011 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:06.579 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:07.135 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:07.713 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:08.295 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:08.869 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:09.465 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 RNl+  1.4 -                        agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:10.046 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:10.622 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:11.192 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:11.755 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:12.323 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:12.886 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:13.442 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:14.012 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:14.595 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.6 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:15.162 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:15.728 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:16.298 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:16.869 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:17.442 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:17.985 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:18.525 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:19.090 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:19.657 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:20.226 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:20.797 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:21.370 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:21.943 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:22.525 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:23.133 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:23.702 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:24.266 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:24.824 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:25.365 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:25.931 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:26.487 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:27.030 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:27.563 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:28.106 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:28.660 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:29.205 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:29.743 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:30.287 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:30.840 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:31.403 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:31.953 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:32.503 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:33.064 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:33.607 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:34.170 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:34.735 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:35.303 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:35.855 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.3 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:36.445 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:37.006 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:37.569 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:38.138 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:38.712 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:39.281 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:39.829 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:40.376 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:40.920 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:41.462 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:42.018 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:42.586 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:43.134 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:43.710 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:44.270 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:44.818 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:45.376 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:45.909 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:46.444 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:46.991 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:47.548 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:48.089 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:48.625 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:49.164 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:49.699 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:50.245 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:50.808 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:51.369 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 RNl+  1.5 -                        agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:51.918 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:52.471 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:53.037 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:53.598 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:54.156 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:54.728 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:55.305 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:55.869 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:56.427 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:56.976 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:57.545 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:58.108 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:58.662 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:59.194 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:53:59.732 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:00.283 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:00.852 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:01.417 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:01.990 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:02.555 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 RNl+  1.4 -                        agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:03.128 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:03.695 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:04.261 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:04.805 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:05.389 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:05.987 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:06.532 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:07.070 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:07.652 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:08.235 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:08.829 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:09.396 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:09.978 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:10.549 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:11.112 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:11.672 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:12.233 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:12.806 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:13.367 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:13.930 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:14.472 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:15.008 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:15.553 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:16.113 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:16.726 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:17.284 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:17.850 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:18.435 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.5 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:18.986 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:19.527 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:20.087 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:20.659 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:21.220 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:21.781 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:22.349 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:22.919 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:23.485 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:24.054 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:24.599 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:25.166 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:25.733 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+
+2026-11-30 18:54:26.321 KST
+[Thread status]
+    PID     TID STAT %CPU WCHAN                    COMMAND
+  29274   29274 S+    0.0 do_wait                  agent-leak-app
+  29276   29276 SNl+  0.0 futex_do_wait            agent-leak-app
+  29276   29337 SNl+  1.4 poll_schedule_timeout.co agent-leak-app
+  29276   29338 SNl+  0.6 poll_schedule_timeout.co agent-leak-app
+

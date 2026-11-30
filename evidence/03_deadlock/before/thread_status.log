@@ -1,0 +1,30 @@
+Mon Nov 30 18:34:06 KST 2026
+    PID     TID STAT %CPU WCHAN                            COMMAND
+  13547   13547 S+    0.1 do_wait                          agent-leak-app
+  13549   13549 SNl+  0.0 futex_do_wait                    agent-leak-app
+  13549   13690 SNl+  0.0 futex_do_wait                    agent-leak-app
+  13549   13691 SNl+  0.0 futex_do_wait                    agent-leak-app
+Mon Nov 30 18:34:08 KST 2026
+    PID     TID STAT %CPU WCHAN                            COMMAND
+  13547   13547 S+    0.0 do_wait                          agent-leak-app
+  13549   13549 SNl+  0.0 futex_do_wait                    agent-leak-app
+  13549   13690 SNl+  0.0 futex_do_wait                    agent-leak-app
+  13549   13691 SNl+  0.0 futex_do_wait                    agent-leak-app
+Mon Nov 30 18:34:10 KST 2026
+    PID     TID STAT %CPU WCHAN                            COMMAND
+  13547   13547 S+    0.0 do_wait                          agent-leak-app
+  13549   13549 SNl+  0.0 futex_do_wait                    agent-leak-app
+  13549   13690 SNl+  0.0 futex_do_wait                    agent-leak-app
+  13549   13691 SNl+  0.0 futex_do_wait                    agent-leak-app
+Mon Nov 30 18:34:12 KST 2026
+    PID     TID STAT %CPU WCHAN                            COMMAND
+  13547   13547 S+    0.0 do_wait                          agent-leak-app
+  13549   13549 SNl+  0.0 futex_do_wait                    agent-leak-app
+  13549   13690 SNl+  0.0 futex_do_wait                    agent-leak-app
+  13549   13691 SNl+  0.0 futex_do_wait                    agent-leak-app
+Mon Nov 30 18:34:14 KST 2026
+    PID     TID STAT %CPU WCHAN                            COMMAND
+  13547   13547 S+    0.0 do_wait                          agent-leak-app
+  13549   13549 SNl+  0.0 futex_do_wait                    agent-leak-app
+  13549   13690 SNl+  0.0 futex_do_wait                    agent-leak-app
+  13549   13691 SNl+  0.0 futex_do_wait                    agent-leak-app
